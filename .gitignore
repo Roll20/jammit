@@ -6,3 +6,4 @@ test/precache
 .ruby-version
 .DS_Store
 Gemfile.lock
+gitleaks_report.json
